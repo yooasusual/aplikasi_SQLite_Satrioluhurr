@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.SQLite" parent="android:Theme.Material.Light.NoActionBar" />
+
+            <!-- ... other styles and themes ... -->
+
+            <!-- <style name="Theme.SQLite" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+                <!- Attributes for your theme go here -->
+            </resources>
